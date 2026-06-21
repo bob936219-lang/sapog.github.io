@@ -1,0 +1,18 @@
+body{
+font-family:Arial;
+width:900px;
+margin:auto;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+pre{
+border:1px solid gray;
+height:400px;
+overflow:auto;
+padding:10px;
+}
